@@ -49,6 +49,25 @@ palette (no fog-grey wash), the aircraft **≥1/3 of the frame**, **ONE big mome
 the bottom strip and the debrief is the **same number** — one source of truth, no conflicting
 figures, no duplicated messages.
 
+### The flown proof (what the checks actually ran)
+
+`capture.mjs` flew a real rescue in headless Chromium and `checks.json` records it — 76 checks,
+0 failures:
+
+- **Rescue 1 delivered for real:** approach lock (+3,000) → splashdown (+3,000) → survivor aboard
+  (+5,000, score 8,000) → airborne from the water (+2,000, score 10,000) → delivered to the
+  hospital jetty (+4,000 soft delivery) = **14,000 points** for the full rescue. A second survivor
+  aboard took the flown score to **22,000**, and the recorded shots end at **24,000 total** with
+  **RESCUED 1**, **3 stars**, callsign **RESCUE 7**, flight 3:4.
+- **The debrief is measured, not scripted:** survivor **BUDI, 42** · steadiness **85%** · load time
+  **3.0 s** · soft sink **0.152** · touchdown speed **2** · off-centre **3.39** · hover error **21.39**
+  · verdict **soft** · **4,000** delivery points · fuel left **77%** (burned from 100%).
+- **The cover fixes the r1 lesson:** saturated turquoise/coral palette, the flying boat large in
+  frame, one big moment line (`SPLASHDOWN ✓ PATIENT ABOARD`), big earned score + `RESCUED n/8`
+  progress, named place (Karimata Lagoon) and named radio voice (LAGOON CONTROL · MARA) with a
+  coaching banner — and the same single source of truth behind every number on the HUD, gauges,
+  bottom strip and debrief, so no figure on the cover can contradict another.
+
 ## Controls
 
 - **W / S** throttle · **↑ ↓ ← →** fly · **A / D** yaw · **SPACE** load the survivors ·

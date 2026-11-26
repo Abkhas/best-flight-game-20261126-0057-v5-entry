@@ -1,0 +1,342 @@
+{
+  "shots": [
+    {
+      "callsign": "RESCUE 7",
+      "score": 24000,
+      "missionsFlown": 1,
+      "rescued": 1,
+      "stars": 3,
+      "flight": "3:4"
+    },
+    {
+      "callsign": "RESCUE 7",
+      "score": 24000,
+      "missionsFlown": 1,
+      "rescued": 1,
+      "stars": 3,
+      "flight": "3:1"
+    },
+    {
+      "callsign": "RESCUE 7",
+      "score": 24000,
+      "missionsFlown": 1,
+      "rescued": 1,
+      "stars": 3,
+      "flight": "3:4"
+    },
+    {
+      "callsign": "RESCUE 7",
+      "score": 24000,
+      "missionsFlown": 1,
+      "rescued": 1,
+      "stars": 3,
+      "flight": "3:4"
+    }
+  ],
+  "checks": {
+    "boot: game object + first frames rendered": {
+      "pass": true,
+      "detail": "frames=17"
+    },
+    "boot: title screen visible": {
+      "pass": true,
+      "detail": ""
+    },
+    "boot: 4 sorties listed on the flight plan": {
+      "pass": true,
+      "detail": ""
+    },
+    "boot: 3 pilot slots on title": {
+      "pass": true,
+      "detail": ""
+    },
+    "boot: turnaround refit row present": {
+      "pass": true,
+      "detail": ""
+    },
+    "boot: base card names Karimata Base lagoon": {
+      "pass": true,
+      "detail": ""
+    },
+    "play: approach lock earned for real (phase lock)": {
+      "pass": true,
+      "detail": "phase=lock score=3000"
+    },
+    "play: splashdown lock scores +3000": {
+      "pass": true,
+      "detail": "score=3000"
+    },
+    "play: radio log reports the lock (LAGOON CONTROL)": {
+      "pass": true,
+      "detail": ""
+    },
+    "play: splashdown on the water for real (onWater, soft sink)": {
+      "pass": true,
+      "detail": "onWater=true sink=0.1572793465482194"
+    },
+    "play: survivor aboard for real (+5000, score 8000)": {
+      "pass": true,
+      "detail": "phase=aboard score=8000"
+    },
+    "play: airborne from the water for real (+2000, score 10000)": {
+      "pass": true,
+      "detail": "phase=airborne score=10000"
+    },
+    "play: rescue 1 delivered for real (delivered = 1)": {
+      "pass": true,
+      "detail": "delivered=1 score=14000"
+    },
+    "play: full rescue scores 14000 (3000 lock + 5000 aboard + 2000 airborne + 4000 soft)": {
+      "pass": true,
+      "detail": "score=14000"
+    },
+    "play: debrief measures recorded (steadiness, load time, soft sink)": {
+      "pass": true,
+      "detail": "{\"steadiness\":85,\"loadTime\":3.0000000000000426,\"sink\":0.1522302730936023,\"fuelLeft\":77,\"verdict\":\"soft\",\"points\":4000,\"stars\":3,\"delivered\":1,\"of\":3,\"name\":\"BUDI, 42\",\"touchdownSpeed\":2,\"offCentre\":3.3920445720416836,\"hoverErr\":21.388870777364616}"
+    },
+    "play: fuel burned (not 100%)": {
+      "pass": true,
+      "detail": "fuel=77.3668667904706"
+    },
+    "play: storm clock ticking (under 12:00)": {
+      "pass": true,
+      "detail": "stormLeft=604.9003999999737"
+    },
+    "play: second survivor aboard (score 22000)": {
+      "pass": true,
+      "detail": "score=22000 phase=aboard"
+    },
+    "legibility: night shot": {
+      "pass": true,
+      "detail": "[]"
+    },
+    "polish: no radio line truncates (scrollWidth fits)": {
+      "pass": true,
+      "detail": "LAGOON CONTROL ON THE WATER — TAXI TO THE RAFT 400/400 | LAGOON CONTROL AT THE RAFT — LOADING SURVIVORS 400/400 | LAGOON CONTROL PATIENT ABOARD +5000 — TAKE OFF 400/400 | LAGOON CONTROL AIRBORNE +2000 — FLY TO THE JETTY 400/400"
+    },
+    "polish: big moment line hidden in the cockpit shot (cover only)": {
+      "pass": true,
+      "detail": ""
+    },
+    "polish: storm decision banner visible (2nd decision)": {
+      "pass": true,
+      "detail": "STORM CLOSING IN — PRESS 1 ABORT · 2 FINISH THE RESCUE"
+    },
+    "polish: storm decision answers on the real input path (Digit2 = FINISH)": {
+      "pass": true,
+      "detail": "FINISH"
+    },
+    "polish: coaching banner tells the pilot what to do": {
+      "pass": true,
+      "detail": "LAGOON CONTROL · MARA — FLY TO THE GOLD RING — SWELL 1.2 M, FLARE EARLY"
+    },
+    "polish: splashdown-check panel live with targets": {
+      "pass": true,
+      "detail": "SPLASHDOWN CHECKAPPROACH 21.2 M ✓ LOCK ≤25 MTAXI 6.6 M/S ✓ <8 M/S AT RAFTSINK 0.0 M/S ✓ <3.0 M/SSWELL 1.2 M LAGOON 04"
+    },
+    "polish: chart inset names the lagoon (reef + islands + jetty)": {
+      "pass": true,
+      "detail": ""
+    },
+    "polish: storm front named on the HUD (live NM)": {
+      "pass": true,
+      "detail": "STORM FRONT — 0.5 NM BEHIND"
+    },
+    "polish: next survivor named on the checklist (AGUS, 35)": {
+      "pass": true,
+      "detail": "RESCUE CHECKLIST — LAGOON RESCUE☑ LOCATE THE DISTRESS CALL☑ FLY TO THE RAFT☑ SPLASH DOWN ON THE SWELL☑ TAXI TO THE RAFT☑ LOAD THE SURVIVORS☑ TAKE OFF FROM THE WATER☑ DELIVER TO THE JETTYNEXT: AGUS, 35 · 1 / 3 THIS SORTIE"
+    },
+    "polish: warning-lights gauge has a lit lamp (STORM / ABOARD)": {
+      "pass": true,
+      "detail": ""
+    },
+    "play: cockpit panel lit (7 gauges drawn)": {
+      "pass": true,
+      "detail": ""
+    },
+    "play: chart inset drawn (raft ring + boat dot)": {
+      "pass": true,
+      "detail": ""
+    },
+    "cover: rescue raft ahead in frame": {
+      "pass": true,
+      "detail": "{\"x\":474,\"y\":623,\"visible\":true}"
+    },
+    "cover: lit hospital jetty ahead in frame": {
+      "pass": true,
+      "detail": "{\"x\":693,\"y\":458,\"visible\":true}"
+    },
+    "cover: earned score on the HUD (24000, matches the record)": {
+      "pass": true,
+      "detail": "score=24000"
+    },
+    "cover: score box does not overlap the storm box (no clipped 22,000)": {
+      "pass": true,
+      "detail": "hud-score L829 R1040 | hud-storm L1064 R1268"
+    },
+    "cover: rescued progress on the HUD (1/8)": {
+      "pass": true,
+      "detail": "RESCUED 1 / 8 · STARS 3 / 24"
+    },
+    "cover: storm timer on the HUD (counts down from 12:00)": {
+      "pass": true,
+      "detail": "04:46"
+    },
+    "cover: HUD shows altitude + speed + heading + throttle": {
+      "pass": true,
+      "detail": ""
+    },
+    "cover: objective shows live distance to the next target": {
+      "pass": true,
+      "detail": "Survivor aboard — hospital jetty 394 m ↑ AHEAD — land on the water gentle"
+    },
+    "cover: radio log has the named base voice (LAGOON CONTROL)": {
+      "pass": true,
+      "detail": ""
+    },
+    "cover: rescue checklist visible with steps ticked": {
+      "pass": true,
+      "detail": ""
+    },
+    "cover: rescue state on the HUD (ABOARD)": {
+      "pass": true,
+      "detail": ""
+    },
+    "cover: splashdown-check panel reads a locked approach (✓)": {
+      "pass": true,
+      "detail": "SPLASHDOWN CHECKAPPROACH 1.4 M ✓ LOCK ≤25 MTAXI 3.3 M/S ✓ <8 M/S AT RAFTSINK 0.1 M/S ✓ <3.0 M/SSWELL 1.2 M LAGOON 04"
+    },
+    "legibility: cover (no overflow / overlap / out-of-frame)": {
+      "pass": true,
+      "detail": "[]"
+    },
+    "cover: ONE big moment line visible (SPLASHDOWN ✓ PATIENT ABOARD)": {
+      "pass": true,
+      "detail": "SPLASHDOWN ✓ PATIENT ABOARD"
+    },
+    "cover: full gauge panel shown in the chase frame": {
+      "pass": true,
+      "detail": ""
+    },
+    "cover: coaching banner names MARA + the swell": {
+      "pass": true,
+      "detail": "LAGOON CONTROL · MARA — PATIENT ABOARD — THROTTLE UP, LIFT OFF IN 1.2 M SWELL"
+    },
+    "legibility: proof screen": {
+      "pass": true,
+      "detail": "[]"
+    },
+    "proof: 6 honest debrief cells shown": {
+      "pass": true,
+      "detail": ""
+    },
+    "proof: total score cell shows the session score": {
+      "pass": true,
+      "detail": ""
+    },
+    "proof: approach steadiness + load time + splashdown softness shown": {
+      "pass": true,
+      "detail": ""
+    },
+    "proof: session medal + rank + BEST score shown (real values)": {
+      "pass": true,
+      "detail": ""
+    },
+    "proof: rank letter computed from the session": {
+      "pass": true,
+      "detail": ""
+    },
+    "proof: debrief headline names the delivered survivor": {
+      "pass": true,
+      "detail": ""
+    },
+    "proof: incident line from the record (clean session)": {
+      "pass": true,
+      "detail": ""
+    },
+    "polish: proof headline names the delivered survivor (BUDI, 42)": {
+      "pass": true,
+      "detail": "RESCUE COMPLETE — BUDI, 42 · SURVIVOR 1 OF 3 DELIVERED · 3★ OF 3 · SOFT LANDING"
+    },
+    "polish: flight recorder chart drawn from the real time-series": {
+      "pass": true,
+      "detail": ""
+    },
+    "polish: touchdown plan shows 4 measured numbers": {
+      "pass": true,
+      "detail": "TOUCHDOWN PLAN — MEASURED AT DELIVERYSINK0.2 M/SSOFT ≤ 3.0 M/SSPEED2 KTAT TOUCHDOWNOFF CENTRELINE3.4 MFROM PAD CENTREAPPROACH ERROR21.4 MAT SPLASHDOWN LOCK"
+    },
+    "proof: all 4 sorties show a score/medal state": {
+      "pass": true,
+      "detail": ""
+    },
+    "proof: pilot-log progress line in the debrief note": {
+      "pass": true,
+      "detail": ""
+    },
+    "proof: persistent top + bottom bars visible": {
+      "pass": true,
+      "detail": ""
+    },
+    "legibility: title screen": {
+      "pass": true,
+      "detail": "[]"
+    },
+    "title: 4 sorties with different goals listed": {
+      "pass": true,
+      "detail": ""
+    },
+    "title: sortie 1 shows its earned score": {
+      "pass": true,
+      "detail": ""
+    },
+    "title: turnaround refit row visible (live points)": {
+      "pass": true,
+      "detail": ""
+    },
+    "title: persistent top + bottom bars visible": {
+      "pass": true,
+      "detail": ""
+    },
+    "title: top bar shows the session score": {
+      "pass": true,
+      "detail": ""
+    },
+    "polish: count banner in the largest numerals (4 · 8 · 24)": {
+      "pass": true,
+      "detail": "4 SORTIES·8 SURVIVORS·24 STARS"
+    },
+    "consistency: proof vs title record identical": {
+      "pass": true,
+      "detail": "[{\"callsign\":\"RESCUE 7\",\"score\":24000,\"missionsFlown\":1,\"rescued\":1,\"stars\":3,\"flight\":\"3:4\"},{\"callsign\":\"RESCUE 7\",\"score\":24000,\"missionsFlown\":1,\"rescued\":1,\"stars\":3,\"flight\":\"3:4\"}]"
+    },
+    "zero console errors": {
+      "pass": true,
+      "detail": ""
+    },
+    "zero failed network requests": {
+      "pass": true,
+      "detail": ""
+    },
+    "file: 01-cover.jpg exists (232 KB, ≤256 KiB)": {
+      "pass": true,
+      "detail": "237791 bytes"
+    },
+    "file: 02-night.jpg exists (222 KB, ≤256 KiB)": {
+      "pass": true,
+      "detail": "226964 bytes"
+    },
+    "file: 03-proof.jpg exists (182 KB, ≤256 KiB)": {
+      "pass": true,
+      "detail": "186006 bytes"
+    },
+    "file: 04-title.jpg exists (186 KB, ≤256 KiB)": {
+      "pass": true,
+      "detail": "190902 bytes"
+    },
+    "contact sheet built": {
+      "pass": true,
+      "detail": ""
+    }
+  }
+}
